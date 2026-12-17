@@ -1,0 +1,15 @@
+{
+  "goal": "build_habit",
+  "owned": [
+    "soft_brush",
+    "fluoride_paste",
+    "floss",
+    "timer"
+  ],
+  "minutesPerDay": 8,
+  "sensitive": true,
+  "braces": false,
+  "dryMouth": false,
+  "pain": false,
+  "swelling": false
+}
